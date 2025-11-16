@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+:root {
+  --color-logo: white;
+  --color-navItems: #6C727F;
+  --color-navButton: #9EA3AE;
+};
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --font-spaceMono: "Space Mono", monospace;
+}
+
+@layer utilities {
+  .container {
+    @apply px-4 mx-auto  md:px-8 lg:px-12 2xl:max-w-screen-xl;
+  }
+};
+@layer base {
+  body {
+    @apply bg-[#262A2C];
+    
+  }
+};
